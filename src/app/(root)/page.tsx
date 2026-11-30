@@ -88,14 +88,13 @@ export default function Home() {
 
           <div className="mt-4 text-center flex flex-col gap-4">
             <p className="text-md">
-              I&apos;m a student from Australia currently learning full-stack
-              dev. I know how to build in Python, Typescript, and currently
-              learning C#. Describe myself in one word?{" "}
-              <span className="italic">absent-minded</span>.
+              Student from Australia learning full-stack dev. I know how to
+              build in Python, Typescript, and I&apos;m currently learning C#,
+              Java, and Go.
             </p>
 
             <p className="text-md">
-              I&apos;m currently a volunteer PR reviewer at{" "}
+              Additionally, I&apos;m currently a PR reviewer at{" "}
               <Link href="https://is-a.dev" target="_blank">
                 is-a.dev
               </Link>{" "}
@@ -107,7 +106,11 @@ export default function Home() {
               <Link href="/projects" target="_blank">
                 projects
               </Link>{" "}
-              on my GitHub.
+              on my GitHub - including{" "}
+              <Link href="https://github.com/linuskang/orca" target="_blank">
+                Orca
+              </Link>
+              , a super cool control plane for managing your homelab infra.
             </p>
 
             <p className="text-md">
@@ -157,7 +160,7 @@ export default function Home() {
               </Link>
 
               <Link
-                href="https://discord.com/users/"
+                href="https://discord.com/users/1222288252623650901"
                 area-label="Discord"
                 className="no-icon text-foreground/75 hover:text-white transition-colors"
               >

@@ -62,4 +62,4 @@ Yeah. Winning this 2 years in a row feels pretty surreal. My first submission in
 
 here are some tips i think are extremely important if you want to participate:
 
-- hi
+- 

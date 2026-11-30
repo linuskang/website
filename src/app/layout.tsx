@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Andika, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import { Suspense } from "react";
-import Australian from "@/components/australia";
 import Spinner from "@/components/spinner";
 import "./globals.css";
 
@@ -33,7 +32,6 @@ export default function RootLayout({
       className={`${andika.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
-        <Script src="/oneko.js" strategy="lazyOnload" />
         <Script
           defer
           src="https://analytics.linus.my/script.js"
@@ -48,7 +46,7 @@ export default function RootLayout({
             </div>
           }
         >
-          <Australian>{children}</Australian>
+          {children}
         </Suspense>
       </body>
     </html>
